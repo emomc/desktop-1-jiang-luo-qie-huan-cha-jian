@@ -1,0 +1,13 @@
+name: Jiangluo
+version: 2.0.0
+main: com.xiaotang.Jiangluo
+api-version: 1.12
+author: xiaotang
+commands:
+  jiangluo:
+    description: 插件主命令
+    usage: /jl <add|remove|list|set|reload|help>
+    aliases: [jl]
+permissions:
+  jiangluo.admin:
+    default: op
